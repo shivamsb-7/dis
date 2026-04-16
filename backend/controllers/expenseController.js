@@ -18,6 +18,7 @@ exports.addExpense = (req, res) => {
 // Get Expenses by User
 exports.getExpenses = (req, res) => {
   const user_id = req.params.user_id;
+  console.log("USER ID:", req.params);
 
   const sql = `
     SELECT e.*, c.category_name, c.type
